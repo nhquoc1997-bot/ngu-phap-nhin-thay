@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngữ pháp nhìn thấy</title>
+<meta name="claude:search" content="Trang học ngữ pháp tiếng Anh bằng hình cho người Việt: bản đồ 12 thì xếp thành lưới, mỗi thì có tranh tình huống, trục thời gian, phần so sánh vì sao dùng thì này mà không dùng thì khác, giải thích tiếng Việt, công thức, lỗi hay sai và bài tập điền từ, chọn câu, sắp xếp câu. Có thêm mạo từ a/an/the, giới từ in/on/at và trang luyện tập tạo câu mới không lặp lại. Giao diện kiểu ứng dụng điện thoại có thanh điều hướng dưới đáy, hiệu ứng chuyển động nhẹ. Có chế độ ôn lại câu sai và chế độ dạy toàn màn hình. Giống bộ thẻ học flashcard ngữ pháp trực quan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#map"><span class="logo">NP</span>Ngữ pháp nhìn thấy</a>
+  <button class="hbtn" id="teachBtn" type="button">Chế độ dạy</button>
+  <a class="bob" href="https://www.facebook.com/bobnguyen97/">Thầy Bob</a>
+</div></header>
+<nav class="tabbar" aria-label="Điều hướng chính">
+  <a href="#map" data-tab="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>Học</a>
+  <a href="#practice" data-tab="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Luyện tập</a>
+  <a href="#review" data-tab="review" id="revBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg><span id="revN">Ôn lại</span></a>
+</nav>
+<main id="app" class="wrap"></main>
+<footer><div class="wrap">
+  <p><a href="https://www.facebook.com/bobnguyen97/">Thầy Bob · Tiếng Anh giao tiếp</a></p>
+  <p>Học ngữ pháp bằng hình và tình huống đời thường.</p>
+</div></footer>
+<script src="scenes.js"></script>
+<script src="data.js"></script>
+<script src="data2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
